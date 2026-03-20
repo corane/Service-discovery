@@ -1,0 +1,13 @@
+[
+  {
+    "targets": [
+      "https://example.com",
+      "https://www.wikipedia.org",
+      "https://www.openstreetmap.org"
+    ],
+    "labels": {
+      "env": "tp_file_sd",
+      "projet": "supervision"
+    }
+  }
+]
